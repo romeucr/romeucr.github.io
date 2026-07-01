@@ -894,14 +894,4 @@ section {
 .site-footer a {
   color: var(--color-secondary);
 }
-
-.back-to-top {
-  background: none;
-  border: none;
-  color: var(--color-secondary);
-  cursor: pointer;
-  font-family: inherit;
-  font-size: inherit;
-  padding: 0;
-}
 /*# sourceMappingURL=styles.css.map */

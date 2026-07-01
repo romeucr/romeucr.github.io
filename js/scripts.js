@@ -60,9 +60,6 @@ document.querySelectorAll('.collapsible-btn').forEach((btn) => {
    })
 })
 
-document.querySelector('.back-to-top').addEventListener('click', (e) => {
-   e.preventDefault()
-   setActiveSection('home')
-})
+document.getElementById('year').textContent = new Date().getFullYear()
 
 pageTransitions()
