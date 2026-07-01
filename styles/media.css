@@ -1,7 +1,7 @@
 /* Tablet landscape */
 @media screen and (max-width: 1024px) {
   section {
-    padding: 2rem 8rem;
+    padding: 2rem 8rem 4rem;
   }
 
   .header-content .right-header {
@@ -32,7 +32,7 @@
 /* Tablet portrait */
 @media screen and (max-width: 768px) {
   section {
-    padding: 2rem 3rem;
+    padding: 2rem 3rem 4rem;
   }
 
   .header-content {
@@ -118,7 +118,7 @@
 /* Phone */
 @media screen and (max-width: 480px) {
   section {
-    padding: 1.5rem 1.5rem;
+    padding: 1.5rem 1.5rem 4rem;
   }
 
   .header-content {
