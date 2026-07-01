@@ -51,4 +51,13 @@ document.querySelector('.theme-btn').addEventListener('keydown', (e) => {
    }
 })
 
+document.querySelectorAll('.collapsible-btn').forEach((btn) => {
+   btn.addEventListener('click', () => {
+      const collapsible = btn.closest('.collapsible')
+      const expanded = collapsible.classList.toggle('expanded')
+      btn.textContent = expanded ? 'Show less' : 'Show more'
+      btn.setAttribute('aria-expanded', expanded)
+   })
+})
+
 pageTransitions()
