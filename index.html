@@ -4,8 +4,15 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Full-stack programmer portfolio of Romeu Castro Rodrigues - Java, Spring, ReactJS, Kotlin and more" />
+    <meta property="og:title" content="Romeu's Portfolio" />
+    <meta property="og:description" content="Full-stack programmer portfolio - Java, Spring, ReactJS" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://romeucr.github.io" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <title>Romeu's Portfolio</title>
     <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/media.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -1112,24 +1119,24 @@
         </div>
       </section>
     </main>
-    <div class="buttons">
-      <div class="btn active-btn" data-id="home">
+    <div class="buttons" role="tablist" aria-label="Section navigation">
+      <div class="btn active-btn" data-id="home" role="tab" aria-label="Home" aria-selected="true" tabindex="0">
         <i class="fas fa-home"></i>
       </div>
-      <div class="btn" data-id="about">
+      <div class="btn" data-id="about" role="tab" aria-label="About" aria-selected="false" tabindex="0">
         <i class="fas fa-user"></i>
       </div>
-      <div class="btn" data-id="studies">
+      <div class="btn" data-id="studies" role="tab" aria-label="Studies" aria-selected="false" tabindex="0">
         <i class="fas fa-book-open"></i>
       </div>
-      <div class="btn" data-id="portfolio">
+      <div class="btn" data-id="portfolio" role="tab" aria-label="Portfolio" aria-selected="false" tabindex="0">
         <i class="fas fa-briefcase"></i>
       </div>
-      <div class="btn" data-id="contact">
+      <div class="btn" data-id="contact" role="tab" aria-label="Contact" aria-selected="false" tabindex="0">
         <i class="fas fa-envelope-open"></i>
       </div>
     </div>
-    <div class="theme-btn">
+    <div class="theme-btn" role="button" aria-label="Toggle dark and light theme" tabindex="0">
       <i class="fas fa-adjust"></i>
     </div>
     <script src="./js/scripts.js"></script>
